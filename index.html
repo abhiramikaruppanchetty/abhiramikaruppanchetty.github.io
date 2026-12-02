@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abhirami Karuppanchetty | Finance Portfolio</title>
+<meta name="description" content="Portfolio of Abhirami Karuppanchetty, MSc Finance (Corporate Finance), NUS Business School: valuation, private equity, credit and research projects.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Abhirami Karuppanchetty | Finance Portfolio">
+<meta property="og:description" content="Valuation, private equity, credit and research projects, with reports and Excel models.">
+<meta property="og:url" content="https://abhiramikc4.github.io/portfolio/">
+<meta property="og:image" content="https://abhiramikc4.github.io/portfolio/assets/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root {
+    --text: #1a1a1a;
+    --muted: #5c5c5c;
+    --line: #e2e2e2;
+    --soft: #f7f7f7;
+    --accent: #1f3a5f;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0; background: #fff; color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+
+  /* Navigation */
+  nav { border-bottom: 1px solid var(--line); background: #fff; position: sticky; top: 0; z-index: 10; }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 56px; }
+  nav .name { font-weight: 600; color: var(--text); text-decoration: none; }
+  nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 22px; font-size: 15px; }
+  nav ul a { color: var(--muted); text-decoration: none; }
+  nav ul a:hover { color: var(--text); }
+
+  /* Intro */
+  .intro { padding: 56px 0 40px; border-bottom: 1px solid var(--line); }
+  .intro h1 { font-size: 34px; line-height: 1.2; margin: 0 0 6px; font-weight: 600; }
+  .intro .title { font-size: 18px; color: var(--muted); margin: 0 0 20px; }
+  .intro p { max-width: 640px; margin: 0 0 22px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn { display: inline-block; padding: 8px 16px; border: 1px solid var(--text); border-radius: 4px; color: var(--text); text-decoration: none; font-size: 15px; font-weight: 500; }
+  .btn.primary { background: var(--text); color: #fff; }
+  .btn:hover { opacity: 0.85; }
+
+  section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 24px; font-weight: 600; margin: 0 0 6px; }
+  .lead { color: var(--muted); margin: 0 0 28px; }
+
+  /* Project index table */
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 13px; font-weight: 600; color: var(--muted); border-bottom: 1px solid var(--text); }
+  td:first-child a { font-weight: 500; }
+  td.files { white-space: nowrap; color: var(--muted); }
+
+  /* Project write-ups */
+  .group-title { font-size: 13px; font-weight: 600; color: var(--muted); margin: 40px 0 0; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+  .group-title:first-of-type { margin-top: 0; }
+  article, section { scroll-margin-top: 64px; }
+  article { padding: 28px 0 32px; border-bottom: 1px solid var(--line); }
+  article:last-child { border-bottom: 0; padding-bottom: 0; }
+  .context { font-size: 14px; color: var(--muted); margin: 0 0 4px; }
+  h3 { font-size: 20px; font-weight: 600; margin: 0 0 10px; line-height: 1.35; }
+  article > p { margin: 0 0 16px; max-width: 720px; }
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border: 1px solid var(--line); border-radius: 4px; margin: 0 0 18px; background: var(--soft); }
+  .facts div { padding: 10px 14px; }
+  .facts div + div { border-left: 1px solid var(--line); }
+  .facts dt { font-size: 12px; font-weight: 600; color: var(--muted); margin: 0 0 2px; }
+  .facts dd { margin: 0; font-size: 15px; }
+  article ul { margin: 0 0 16px; padding-left: 20px; max-width: 720px; }
+  article li { margin-bottom: 6px; }
+  figure.preview { margin: 0 0 18px; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; max-width: 720px; }
+  figure.preview img { display: block; width: 100%; height: auto; }
+  figure.preview figcaption { font-size: 13px; color: var(--muted); padding: 8px 12px; border-top: 1px solid var(--line); background: var(--soft); }
+  .cv-row ul { grid-column: 1 / -1; margin: 6px 0 0; padding-left: 20px; font-size: 15px; }
+  .cv-row li { margin-bottom: 4px; }
+  .files-row { font-size: 15px; margin: 0; }
+  .files-row span { color: var(--muted); margin-right: 6px; }
+  .files-row a { margin-right: 16px; }
+
+  /* Experience and education */
+  .cv-row { display: grid; grid-template-columns: 1fr auto; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .cv-row:last-child { border-bottom: 0; }
+  .cv-row strong { font-weight: 600; }
+  .cv-row .when { color: var(--muted); font-size: 15px; text-align: right; }
+  .cv-row .what { grid-column: 1 / -1; color: var(--muted); font-size: 15px; }
+  .skills { display: grid; grid-template-columns: 160px 1fr; gap: 8px 24px; margin: 0; }
+  .skills dt { font-weight: 600; }
+  .skills dd { margin: 0; color: var(--muted); }
+
+  footer { padding: 36px 0 56px; color: var(--muted); font-size: 15px; }
+  footer p { margin: 0 0 6px; }
+
+  @media (max-width: 720px) {
+    nav ul { display: none; }
+    .intro { padding: 40px 0 32px; }
+    .intro h1 { font-size: 28px; }
+    .facts { grid-template-columns: 1fr; }
+    .facts div + div { border-left: 0; border-top: 1px solid var(--line); }
+    table thead { display: none; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
+    td { border: 0; padding: 2px 0; }
+    td.files { white-space: normal; }
+    td.files.none { display: none; }
+    .cv-row { grid-template-columns: 1fr; }
+    .cv-row .when { text-align: left; }
+    .skills { grid-template-columns: 1fr; gap: 2px; }
+    .skills dd { margin-bottom: 10px; }
+  }
+  @media print { nav { display: none; } section { break-inside: avoid; } }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="name" href="#top">Abhirami Karuppanchetty</a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="intro" id="top">
+  <div class="wrap">
+    <h1>Abhirami Karuppanchetty</h1>
+    <p class="title">MSc Finance (Corporate Finance), NUS Business School &middot; Singapore</p>
+    <p>Finance graduate with experience across fundraising, debt financing, project finance and corporate strategy. This page collects my valuation, private equity, credit and research work, with the reports and Excel models available to download.</p>
+    <div class="actions">
+      <a class="btn primary" href="resume/Abhirami-Karuppanchetty-Resume.pdf">Download resume</a>
+      <a class="btn" href="https://www.linkedin.com/in/abhiramikc">LinkedIn</a>
+      <a class="btn" href="mailto:akaruppanchetty@u.nus.edu">Email</a>
+    </div>
+  </div>
+</header>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects at a glance</h2>
+    <p class="lead">Select a project for the summary, results and files.</p>
+    <table>
+      <thead>
+        <tr><th>Project</th><th>Type</th><th>Methods</th><th>Files</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="#tencent">Tencent Holdings valuation</a></td><td>Equity valuation</td><td>FCFF DCF, scenarios, Monte Carlo</td><td class="files">2 reports, model</td></tr>
+        <tr><td><a href="#hawpar">Haw Par Healthcare buyout</a></td><td>Private equity</td><td>DCF, LBO returns, due diligence</td><td class="files">IC deck</td></tr>
+        <tr><td><a href="#genting">Genting Singapore valuation</a></td><td>Equity valuation</td><td>FCFF DCF, scenarios, exit multiple</td><td class="files">Model</td></tr>
+        <tr><td><a href="#debt">Debt facility analysis</a></td><td>Credit</td><td>Borrowing base, covenant testing</td><td class="files">Model</td></tr>
+        <tr><td><a href="#vc">Cap table and exit waterfall</a></td><td>Venture capital</td><td>Cap table, liquidation preferences</td><td class="files">Model</td></tr>
+        <tr><td><a href="#bitcoin">News sentiment and Bitcoin</a></td><td>Research</td><td>OLS, PCA, K-means, GARCH</td><td class="files none">&ndash;</td></tr>
+        <tr><td><a href="#cbdc">Retail CBDC adoption</a></td><td>Research</td><td>Comparative case study</td><td class="files none">&ndash;</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section aria-label="Project details">
+  <div class="wrap">
+
+    <p class="group-title">Valuation and private equity</p>
+
+    <article id="tencent">
+      <p class="context">University project, NUS Business School &middot; 2025</p>
+      <h3>Tencent Holdings: 10-year FCFF valuation with sensitivity and Monte Carlo analysis</h3>
+      <p>A valuation of Tencent built from its FY2022&ndash;FY2024 annual reports and 2Q 2025 interim results, then tested against its key operating drivers.</p>
+      <dl class="facts">
+        <div><dt>Implied value</dt><dd>RMB 550.28 per share</dd></div>
+        <div><dt>Scenario range</dt><dd>RMB 354.60 to 793.41</dd></div>
+        <div><dt>Key inputs</dt><dd>WACC 9.4%, growth 3.8%</dd></div>
+      </dl>
+      <figure class="preview"><a href="tencent-valuation/Tencent-Valuation-Part2.pdf"><img src="assets/tencent-tornado.png" alt="Tornado chart from the sensitivity analysis: impact of each driver on the share price" loading="lazy"></a><figcaption>Tornado chart from the sensitivity analysis: impact of each driver on the share price</figcaption></figure>
+      <ul>
+        <li>Restated historical costs to separate depreciation and amortisation from cost of revenues, selling and G&amp;A expenses.</li>
+        <li>Forecast each revenue segment and the balance sheet for 10 years until the model reached a steady state.</li>
+        <li>Found that growth in value-added services drives most of the value; cost and asset-turnover assumptions matter far less.</li>
+        <li>Ran 10,000 simulations of the Year 1 drivers: results clustered at RMB 540&ndash;580, with a 49.5% probability of exceeding the market price.</li>
+      </ul>
+      <p class="files-row"><span>Files:</span><a href="tencent-valuation/Tencent-Valuation-Part1.pdf">Report, Part 1 (PDF)</a><a href="tencent-valuation/Tencent-Valuation-Part2.pdf">Report, Part 2 (PDF)</a><a href="tencent-valuation/Tencent-FCFF-Model.xlsx" download>Model (Excel)</a></p>
+    </article>
+
+    <article id="hawpar">
+      <p class="context">University project, NUS Business School &middot; 2026</p>
+      <h3>Private equity buyout of Haw Par&rsquo;s healthcare business (Tiger Balm)</h3>
+      <p>An investment committee proposal for a case-study fund to acquire Haw Par&rsquo;s healthcare business, covering the thesis, forecast, valuation, deal terms, diligence and exit.</p>
+      <dl class="facts">
+        <div><dt>Proposed offer</dt><dd>S$805m (12x FY25 profit)</dd></div>
+        <div><dt>Target returns</dt><dd>13.1% Base, 16.8% Bull IRR</dd></div>
+        <div><dt>Funding</dt><dd>S$201m debt, S$630m equity</dd></div>
+      </dl>
+      <figure class="preview"><a href="hawpar-pe-buyout/HawPar-Healthcare-IC-Deck.pdf"><img src="assets/hawpar-valuation.png" alt="Valuation slide from the investment committee deck" loading="lazy"></a><figcaption>Valuation slide from the investment committee deck</figcaption></figure>
+      <ul>
+        <li>Built Bear, Base and Bull forecasts to 2031 from Haw Par&rsquo;s reported results.</li>
+        <li>Supported the price with a DCF at a 6.5% WACC, cross-checked to the seller&rsquo;s 12x and LBO affordability.</li>
+        <li>Sized bank debt at 3x profit, with the rest funded by fund equity.</li>
+        <li>Identified the five diligence questions that would change the price: brand rights, the main distributor, standalone costs, demand and marketing payback.</li>
+      </ul>
+      <p class="files-row"><span>Files:</span><a href="hawpar-pe-buyout/HawPar-Healthcare-IC-Deck.pdf">Investment committee deck (PDF)</a></p>
+    </article>
+
+    <article id="genting">
+      <p class="context">Independent model &middot; Public data &middot; 2026</p>
+      <h3>Genting Singapore: DCF valuation with scenarios</h3>
+      <p>A valuation of the owner of Resorts World Sentosa built from its FY2023&ndash;FY2025 filings and 2026 quarterly results, with a gaming and non-gaming revenue build.</p>
+      <dl class="facts">
+        <div><dt>Implied value</dt><dd>S$0.78 per share (Base)</dd></div>
+        <div><dt>Scenario range</dt><dd>S$0.53 to S$1.00</dd></div>
+        <div><dt>Key inputs</dt><dd>WACC 8.1%, growth 2.0%</dd></div>
+      </dl>
+      <figure class="preview"><a href="genting-dcf/Genting-Singapore-DCF.xlsx"><img src="assets/genting-dcf.png" alt="DCF tab: free cash flow, discounting and implied share price" loading="lazy"></a><figcaption>DCF tab: free cash flow, discounting and implied share price</figcaption></figure>
+      <ul>
+        <li>Switchable Base, Upside and Downside cases for revenue growth and margins.</li>
+        <li>Values the business by perpetuity growth and by exit multiple (S$0.75), with a sensitivity table for each.</li>
+        <li>Bridges net cash to the valuation date, including 2026 cash flow and dividends.</li>
+      </ul>
+      <p class="files-row"><span>Files:</span><a href="genting-dcf/Genting-Singapore-DCF.xlsx" download>Model (Excel)</a></p>
+    </article>
+
+    <p class="group-title">Credit and venture capital</p>
+
+    <article id="debt">
+      <p class="context">Independent model &middot; Illustrative data, based on my debt financing work at SeedFlex &middot; 2026</p>
+      <h3>Debt facility analysis: cost, borrowing base and covenants</h3>
+      <p>A lending company funds its loan book through three credit facilities secured on its loans. The model shows what each facility costs, how much the company can draw, and whether it complies with its covenants.</p>
+      <dl class="facts">
+        <div><dt>Scope</dt><dd>3 lenders, 80-loan tape</dd></div>
+        <div><dt>Lowest all-in cost</dt><dd>Lender A, 8.1%</dd></div>
+        <div><dt>Flag raised</dt><dd>Lender A cash headroom 6%</dd></div>
+      </dl>
+      <figure class="preview"><a href="debt-financing-model/Debt-Financing-Model.xlsx"><img src="assets/debt-borrowing-base.png" alt="Borrowing base and availability by facility" loading="lazy"></a><figcaption>Borrowing base and availability by facility</figcaption></figure>
+      <ul>
+        <li>Tests every loan against its lender&rsquo;s limits on days past due, tenor and borrower concentration.</li>
+        <li>Calculates the borrowing base, available headroom and collateral coverage for each facility.</li>
+        <li>Ranks the lenders on all-in cost, including commitment and upfront fees, and tracks covenants month by month.</li>
+      </ul>
+      <p class="files-row"><span>Files:</span><a href="debt-financing-model/Debt-Financing-Model.xlsx" download>Model (Excel)</a></p>
+    </article>
+
+    <article id="vc">
+      <p class="context">Independent model &middot; Illustrative data &middot; 2026</p>
+      <h3>Cap table and exit waterfall: Seed to Series A</h3>
+      <p>Shows how exit proceeds are split between founders, employees and investors once a company has raised two rounds with liquidation preferences.</p>
+      <dl class="facts">
+        <div><dt>Rounds</dt><dd>$1.5m Seed, $5m Series A</dd></div>
+        <div><dt>Series A converts</dt><dd>Above a $25m exit</dd></div>
+        <div><dt>Founders&rsquo; share</dt><dd>0% to 56% of proceeds</dd></div>
+      </dl>
+      <figure class="preview"><a href="vc-cap-table/VC-Cap-Table-Waterfall.xlsx"><img src="assets/vc-waterfall.png" alt="Exit waterfall: conversion tests, distribution of proceeds and returns" loading="lazy"></a><figcaption>Exit waterfall: conversion tests, distribution of proceeds and returns</figcaption></figure>
+      <ul>
+        <li>Prices each round and sizes the option pool top-up within the Series A pre-money valuation.</li>
+        <li>Pays preferences in order of seniority, then tests whether each investor does better by converting.</li>
+        <li>Reports proceeds, multiples and IRRs for exits from $3m to $200m.</li>
+      </ul>
+      <p class="files-row"><span>Files:</span><a href="vc-cap-table/VC-Cap-Table-Waterfall.xlsx" download>Model (Excel)</a></p>
+    </article>
+
+    <p class="group-title">Research</p>
+
+    <article id="bitcoin">
+      <p class="context">University project, NUS Business School &middot; 2025</p>
+      <h3>When words move markets: crypto news sentiment and Bitcoin returns</h3>
+      <p>Tested whether news sentiment should be used as a return signal or a risk signal when allocating to Bitcoin in multi-strategy funds and private banking portfolios.</p>
+      <dl class="facts">
+        <div><dt>Returns</dt><dd>OLS with macro controls</dd></div>
+        <div><dt>Market regimes</dt><dd>PCA and K-means</dd></div>
+        <div><dt>Volatility</dt><dd>GARCH-family models</dd></div>
+      </dl>
+      <ul>
+        <li>News tone did not reliably predict price direction; trading engagement and momentum mattered more.</li>
+        <li>When markets were nervous (high VIX), the link between engagement and returns strengthened.</li>
+        <li>Disagreement in the news predicted volatility, and negative news raised volatility more than positive news.</li>
+        <li>Conclusion: sentiment is better used to size and hedge positions than for directional bets.</li>
+      </ul>
+    </article>
+
+    <article id="cbdc">
+      <p class="context">University project, NUS Business School &middot; 2026</p>
+      <h3>Why retail central bank digital currencies struggle</h3>
+      <p>A comparison of retail CBDCs in Ecuador, the Eastern Caribbean, Nigeria and China, asking where they break down and what that means for central banks and the wider economy.</p>
+      <dl class="facts">
+        <div><dt>Framework</dt><dd>Trust, technology, merchants, politics</dd></div>
+        <div><dt>Cases</dt><dd>4 countries and regions</dd></div>
+        <div><dt>Key finding</dt><dd>No single failure point</dd></div>
+      </dl>
+      <ul>
+        <li>No single failure point: Ecuador broke on politics, Nigeria on uptake and the Eastern Caribbean on reliability.</li>
+        <li>Even China&rsquo;s e-CNY was about 0.13% of cash in circulation at end-2022, so most economic effects remain potential.</li>
+        <li>Issuance is justified only when a CBDC offers users a clear advantage over existing payment systems.</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience and education</h2>
+    <p class="lead">Full details are in my <a href="resume/Abhirami-Karuppanchetty-Resume.pdf">resume</a>.</p>
+    <div class="cv-row"><strong>SeedFlex Technologies, Singapore</strong><span class="when">Mar 2026 &ndash; Jul 2026</span><span class="what">Graduate Intern, Finance, Strategy &amp; Fundraising</span>
+      <ul>
+        <li>Supported the CFO and CEO on Series A preparation and debt financing at an embedded-finance fintech.</li>
+        <li>Owned the monthly Collateral Monitor and Debt Register, testing pledged loan tapes against lender eligibility criteria.</li>
+        <li>Automated the month-end liquidity model and covenant monitor, cutting preparation time from days to hours.</li>
+      </ul></div>
+    <div class="cv-row"><strong>Porsche Middle East &amp; Africa, Dubai</strong><span class="when">Feb 2025 &ndash; Jul 2025</span><span class="what">Business Development Intern</span>
+      <ul>
+        <li>Supported strategic planning at the regional head office covering 17 markets across the Middle East, Africa and India.</li>
+        <li>Built an Excel tool applying Porsche AG&rsquo;s retail standards to sales forecasts, cutting manual effort by 80%.</li>
+        <li>Developed a due diligence dashboard tracking 20+ KPIs across importer partners, reducing analysis time by 60%.</li>
+      </ul></div>
+    <div class="cv-row"><strong>Abu Dhabi Islamic Bank, Dubai</strong><span class="when">Jul 2023 &ndash; Aug 2023</span><span class="what">Project Finance Intern</span>
+      <ul>
+        <li>Supported the Project Finance &amp; Loan Syndications team on 5 syndicated deals through market research and financial analysis.</li>
+      </ul></div>
+    <div class="cv-row"><strong>NUS Business School, National University of Singapore</strong><span class="when">Aug 2025 &ndash; Jan 2027</span><span class="what">Master of Science in Finance, Corporate Finance specialisation &middot; GPA 4.00</span></div>
+    <div class="cv-row"><strong>Middlesex University Dubai</strong><span class="when">Sep 2022 &ndash; May 2025</span><span class="what">BA (Hons) Business Management and Finance &middot; First Class Honours</span></div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Finance</dt><dd>Financial modelling, DCF and comparables valuation, LBO returns, forecasting, financial statement analysis, debt financing, due diligence</dd>
+      <dt>Analytics</dt><dd>Scenario and sensitivity analysis, Monte Carlo simulation, regression and time-series analysis</dd>
+      <dt>Tools</dt><dd>Excel (advanced), VBA, Python, Capital IQ, LSEG Workspace, Bloomberg, PowerPoint, Think-Cell, Tableau, Power BI</dd>
+      <dt>AI</dt><dd>Claude and ChatGPT for workflow automation, data cleaning and model building</dd>
+      <dt>Languages</dt><dd>English, Tamil, Hindi, Arabic (basic)</dd>
+    </dl>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <p><strong>Contact</strong></p>
+    <p><a href="mailto:akaruppanchetty@u.nus.edu">akaruppanchetty@u.nus.edu</a> &middot; <a href="https://www.linkedin.com/in/abhiramikc">LinkedIn</a> &middot; Singapore</p>
+    <p>Independent models use public or illustrative data. Last updated December 2026.</p>
+  </div>
+</footer>
+
+</body>
+</html>
