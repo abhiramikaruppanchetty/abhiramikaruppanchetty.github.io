@@ -3,7 +3,7 @@
 MSc Finance (Corporate Finance), NUS Business School, Singapore.
 Valuation, private equity, credit and research work, with reports and Excel models.
 
-**Website:** https://abhiramikc4.github.io/portfolio/
+**Website:** https://abhiramikaruppanchetty.github.io/
 **Resume:** [resume/Abhirami-Karuppanchetty-Resume.pdf](resume/Abhirami-Karuppanchetty-Resume.pdf)
 **LinkedIn:** https://www.linkedin.com/in/abhiramikc
 
